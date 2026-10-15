@@ -1,0 +1,7 @@
+extends: existence
+message: "List item ends with '%s'. End the item without a conjunction."
+level: error
+scope: list
+ignorecase: true
+raw:
+  - '\b(?:and|or)\s*$'

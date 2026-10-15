@@ -1,0 +1,6 @@
+extends: existence
+message: "Marketing adjective '%s'. Delete it, or replace it with the measurement that earns the claim."
+level: error
+ignorecase: true
+raw:
+  - '\b(seamless(?:ly)?|robust(?:ly)?|cutting-edge|effortless(?:ly)?|blazing[- ]fast|world-class|state-of-the-art|game-chang(?:ing|er))\b'

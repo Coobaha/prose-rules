@@ -1,0 +1,6 @@
+extends: existence
+message: "Soft phrasal verb '%s'. Use the single plain verb (start, contact, read, begin)."
+level: error
+ignorecase: true
+raw:
+  - '\b(spin(?:ning|s)? up|spun up|reach(?:ing|es|ed)? out|div(?:e|es|ing|ed) into|dove into|kick(?:ing|s|ed)? off|circl(?:e|es|ing|ed) back|touch(?:ing|es|ed)? base)\b'

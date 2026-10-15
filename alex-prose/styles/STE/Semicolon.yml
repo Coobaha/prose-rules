@@ -1,0 +1,6 @@
+extends: existence
+message: "STE bans the semicolon (Rule 8.1). Split into separate sentences."
+level: error
+nonword: true
+raw:
+  - ';'

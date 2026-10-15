@@ -1,0 +1,29 @@
+# prose-rules
+
+Vale rules for prose: the STE style plus the ai-tells and proselint settings we use.
+
+## Use
+
+The repository is private, so Vale can't download a release by URL. Download the zip, then
+point `Packages` at it. ai-tells and proselint come first, because the rules here turn them on.
+
+```sh
+gh release download v1 -R Coobaha/prose-rules -p alex-prose.zip -D ~/.cache/vale
+```
+
+```ini
+StylesPath = .vale/styles
+Packages = proselint, \
+  https://github.com/tbhb/vale-ai-tells/releases/download/v1.37.0/ai-tells.zip, \
+  /Users/<you>/.cache/vale/alex-prose.zip
+```
+
+Then run `vale sync`.
+
+## Release
+
+The zip's top folder must have the same name as the zip, or `vale sync` fails.
+
+```sh
+zip -qr alex-prose.zip alex-prose && gh release create v2 alex-prose.zip
+```

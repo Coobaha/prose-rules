@@ -1,0 +1,7 @@
+# A modal plus a perfect infinitive ("may have failed") is a hedge, not present perfect.
+extends: existence
+message: "Compound tense: '%s'. Use simple past or present, unless current relevance is the point."
+level: warning
+ignorecase: true
+raw:
+  - '(?<!\bmay )(?<!\bmight )(?<!\bcould )(?<!\bshould )(?<!\bwould )(?<!\bmust )\b(has|have|had)\s+(?:been\s+)?\w+(?:ed|en)\b'
