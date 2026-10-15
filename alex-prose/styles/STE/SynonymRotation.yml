@@ -1,0 +1,29 @@
+# One word, one meaning: verbs that writers rotate for the same action.
+# Each key is unique: every member maps to the members after it in its group.
+extends: consistency
+# Vale fills %s with the matched word only, so the message lists the groups for the writer to find the other.
+message: "'%s' and another word of its group both name this action in this file. Groups: check/verify/confirm/validate, delete/remove/erase, start/launch/begin/initiate, stop/halt/terminate, show/display, use/utilize/employ, fix/repair/correct, send/transmit, get/retrieve/obtain, change/modify/alter. Keep the word the file uses most, and use it every time."
+level: error
+ignorecase: true
+either:
+  'check(?:s|es|ed|d|ing)?': '(?:verify|confirm|validate)(?:s|es|ed|d|ing)?'
+  'verify(?:s|es|ed|d|ing)?': '(?:confirm|validate)(?:s|es|ed|d|ing)?'
+  'confirm(?:s|es|ed|d|ing)?': '(?:validate)(?:s|es|ed|d|ing)?'
+  'delete(?:s|es|ed|d|ing)?': '(?:remove|erase)(?:s|es|ed|d|ing)?'
+  'remove(?:s|es|ed|d|ing)?': '(?:erase)(?:s|es|ed|d|ing)?'
+  'start(?:s|es|ed|d|ing)?': '(?:launch|begin|initiate)(?:s|es|ed|d|ing)?'
+  'launch(?:s|es|ed|d|ing)?': '(?:begin|initiate)(?:s|es|ed|d|ing)?'
+  'begin(?:s|es|ed|d|ing)?': '(?:initiate)(?:s|es|ed|d|ing)?'
+  'stop(?:s|es|ed|d|ing)?': '(?:halt|terminate)(?:s|es|ed|d|ing)?'
+  'halt(?:s|es|ed|d|ing)?': '(?:terminate)(?:s|es|ed|d|ing)?'
+  'show(?:s|es|ed|d|ing)?': '(?:display)(?:s|es|ed|d|ing)?'
+  'use(?:s|es|ed|d|ing)?': '(?:utilize|employ)(?:s|es|ed|d|ing)?'
+  'utilize(?:s|es|ed|d|ing)?': '(?:employ)(?:s|es|ed|d|ing)?'
+  'fix(?:s|es|ed|d|ing)?': '(?:repair|correct)(?:s|es|ed|d|ing)?'
+  'repair(?:s|es|ed|d|ing)?': '(?:correct)(?:s|es|ed|d|ing)?'
+  'send(?:s|es|ed|d|ing)?': '(?:transmit)(?:s|es|ed|d|ing)?'
+  # fetch stays out: `git fetch` and `jj git fetch` are command names, not a rotation of get.
+  'get(?:s|es|ed|d|ing)?': '(?:retrieve|obtain)(?:s|es|ed|d|ing)?'
+  'retrieve(?:s|es|ed|d|ing)?': '(?:obtain)(?:s|es|ed|d|ing)?'
+  'change(?:s|es|ed|d|ing)?': '(?:modify|alter)(?:s|es|ed|d|ing)?'
+  'modify(?:s|es|ed|d|ing)?': '(?:alter)(?:s|es|ed|d|ing)?'
