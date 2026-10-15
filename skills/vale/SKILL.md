@@ -1,7 +1,7 @@
 ---
 name: vale
 description: Lint prose for AI writing tells with Vale (ai-tells, proselint, STE), then fix the findings. Use when asked to run vale or to check prose for AI tells, and before you push a change to Markdown files.
-argument-hint: "[paths... | default: changed markdown files]"
+argument-hint: "[paths, or none for the changed Markdown files]"
 allowed-tools: [Bash, Read, Edit, Glob]
 ---
 
