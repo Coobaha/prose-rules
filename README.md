@@ -20,6 +20,11 @@ Packages = proselint, \
 
 Then run `vale sync`.
 
+## Agent skill
+
+`skills/vale` tells an agent how to run Vale and fix what it finds. Install it with
+`pnpm dlx skills add Coobaha/prose-rules`, or link the folder into `~/.claude/skills/vale`.
+
 ## Release
 
 The zip's top folder must have the same name as the zip, or `vale sync` fails.
