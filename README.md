@@ -22,8 +22,8 @@ Then run `vale sync`.
 
 ## Agent skill
 
-`skills/vale` tells an agent how to run Vale and fix what it finds. Install it with
-`pnpm dlx skills add Coobaha/prose-rules`, or link the folder into `~/.claude/skills/vale`.
+`skills/vale/SKILL.md` tells an agent how to run Vale and fix what it finds. Point the agent at
+that file, or copy the folder into its skills folder, such as `~/.claude/skills/vale`.
 
 ## Release
 
