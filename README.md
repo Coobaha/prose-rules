@@ -20,6 +20,14 @@ Packages = proselint, \
 
 Then run `vale sync`.
 
+With Nix, the flake gives the Vale version these rules are tested with. Without Nix, install Vale
+with `brew install vale`.
+
+```sh
+nix run git+ssh://git@github.com/Coobaha/prose-rules -- README.md
+nix develop git+ssh://git@github.com/Coobaha/prose-rules   # a shell with vale
+```
+
 ## Agent skill
 
 `skills/vale/SKILL.md` tells an agent how to run Vale and fix what it finds. Point the agent at
