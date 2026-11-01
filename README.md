@@ -20,7 +20,7 @@ Packages = proselint, \
 
 Then run `vale sync`.
 
-With Nix, the flake gives the Vale version these rules are tested with. Without Nix, install Vale
+With Nix, the flake gives the Vale version that we test these rules with. Without Nix, install Vale
 with `brew install vale`.
 
 ```sh
