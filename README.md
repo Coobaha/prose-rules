@@ -8,7 +8,7 @@ The repository is private, so Vale can't download a release by URL. Download the
 point `Packages` at it. ai-tells and proselint come first, because the rules here turn them on.
 
 ```sh
-gh release download v1 -R Coobaha/prose-rules -p alex-prose.zip -D ~/.cache/vale
+gh release download v2 -R Coobaha/prose-rules -p alex-prose.zip -D ~/.cache/vale
 ```
 
 ```ini
@@ -30,5 +30,5 @@ that file, or copy the folder into its skills folder, such as `~/.claude/skills/
 The zip's top folder must have the same name as the zip, or `vale sync` fails.
 
 ```sh
-zip -qr alex-prose.zip alex-prose && gh release create v2 alex-prose.zip
+zip -qr alex-prose.zip alex-prose && gh release create v3 alex-prose.zip
 ```
